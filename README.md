@@ -22,7 +22,7 @@
 <p align="left">
 <a href="https://github.com/lucifer-135" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="lucifer-135" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/shivansh-gautam-5387121ab" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shivansh-gautam-5387121ab" height="30" width="40" /></a>
-<a href="https://codechef.com/users/cool_voice_36" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/CodeChef_Logo.svg/500px-CodeChef_Logo.svg" alt="cool_voice_36" height="30" width="40" /></a>
+<a href="https://codechef.com/users/cool_voice_36" target="blank"><img align="center" src="https://github.com/syvixor/skills-icons/blob/29849c28d68552101eba258afab2323aee504785/icons/codechef.svg" alt="cool_voice_36" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/shivanshgautam135" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="shivanshgautam135" height="30" width="40" /></a>
 <a href="https://leetcode.com/CTNaV6ivnj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="CTNaV6ivnj" height="30" width="40" /></a>
 </p>
