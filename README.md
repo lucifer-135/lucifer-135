@@ -1,6 +1,6 @@
 # Hi 👋, I'm Shivansh Gautam
 
-### A budding software developer and machine learning engineer
+### Mathematics and Computing undergraduate | Machine Learning, Data Science and Applied AI
 
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=lucifer-135&label=Profile views&color=0e75b6&style=flat" alt="lucifer-135" /> </p> -->
 
@@ -13,8 +13,6 @@
 - 💬 Ask me about **MySQL , AI/ML**
 
 - 📫 How to reach me **shivanshgautam135@gmail.com**
-
-- ⚡ Fun fact **I can finish any project before the deadline.**
 
 - 📄 Know about my experiences **[My Resume](https://drive.google.com/drive/folders/13_IL6Tmwa_AKZvj7A4pEZf5g_Z9HrGaM?usp=sharing)**
 
