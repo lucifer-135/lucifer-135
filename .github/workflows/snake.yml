@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile cards
 
 on:
   schedule:
@@ -22,6 +22,31 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      # fail_on_error stops the job before the push, so the last good cards stay live.
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&langs_count=8
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      # The graph service answers errors with HTTP 200, so check for axis labels too.
+      - name: Download activity graph
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 60 --output dist/activity-graph.svg "https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=${{ github.repository_owner }}&theme=tokyo-night&hide_border=true&area=true"
+          grep -q 'ct-label' dist/activity-graph.svg
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v4

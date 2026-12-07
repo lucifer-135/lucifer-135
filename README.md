@@ -58,8 +58,8 @@ I'm a second-year Mathematics and Computing student at IIT (ISM) Dhanbad. Most o
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lucifer-135&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucifer-135&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -67,10 +67,10 @@ I'm a second-year Mathematics and Computing student at IIT (ISM) Dhanbad. Most o
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucifer-135&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/activity-graph.svg" alt="Contribution graph" />
 </p>
 
-<!-- Snake: generated daily by .github/workflows/snake.yml -->
+<!-- Snake and stats cards: generated daily by .github/workflows/snake.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/github-snake-dark.svg" />
