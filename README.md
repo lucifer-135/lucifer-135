@@ -56,24 +56,29 @@ I'm a second-year Mathematics and Computing student at IIT (ISM) Dhanbad. Most o
 
 ### 📊 GitHub activity
 
+<!-- Cards other than the streak are generated daily by .github/workflows/snake.yml -->
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/top-langs.svg" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lucifer-135&border_radius=10&background=0d1117&border=30363d&stroke=30363d&ring=38bdf8&fire=a78bfa&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=8b949e" />
+    <img height="180" src="https://streak-stats.demolab.com?user=lucifer-135&border_radius=10&background=ffffff&border=d0d7de&stroke=d0d7de&ring=0284c7&fire=7c3aed&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=1f2328&dates=59636e" alt="Contribution streak" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/top-langs-dark.svg" />
+    <img height="180" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/top-langs.svg" alt="Top languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lucifer-135&theme=tokyonight&hide_border=true" alt="Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/activity-graph-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/activity-graph.svg" alt="Contributions in the last 31 days" />
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/activity-graph.svg" alt="Contribution graph" />
-</p>
-
-<!-- Snake and activity cards: generated daily by .github/workflows/snake.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/github-snake.svg" alt="Snake eating my contributions" />
   </picture>
 </p>
 
