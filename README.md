@@ -14,7 +14,6 @@
   <a href="https://www.linkedin.com/in/shivansh-gautam-5387121ab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shivanshgautam135@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://drive.google.com/drive/folders/13_IL6Tmwa_AKZvj7A4pEZf5g_Z9HrGaM?usp=sharing"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lucifer-135&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
@@ -42,10 +41,10 @@ I'm a second-year Mathematics and Computing student at IIT (ISM) Dhanbad. Most o
 |---|---|---|
 | [**Rozmarra**](https://github.com/lucifer-135/Rozmarra) | Lets a doctor test a religious fast on a virtual copy of a Type 2 diabetes patient. Warns of low blood sugar 60 min ahead (AUROC 0.94 on real patients). | Python, LightGBM, SHAP, FastAPI, React |
 | [**ControlPlane Checker**](https://github.com/lucifer-135/ControlPlane-Checker-Enterprise-AI-Trust-Governance) | A checkpoint between apps and LLMs. Scores every reply for made-up answers, runaway cost and leaked personal data, and can block it mid-stream. | TypeScript, Node.js, React, SQLite, Gemini, Ollama |
-| [**Link Necromancer**](https://github.com/lucifer-135/link-necromancer) | Finds links in docs that died or now point to someone else's site. CLI, GitHub Action, web app and MCP server. | TypeScript, Next.js, GitHub Actions |
-| [**Freshness Guard**](https://github.com/lucifer-135/freshness-guard) | A plugin for the Bifrost LLM gateway that catches outdated facts in model answers and checks them against live sources. | Go, Tavily, Docker |
-| [**UrjaNetra**](https://github.com/lucifer-135/urjanetra) | An energy co-pilot for small factories. Schedules furnaces into cheaper tariff hours and flags waste and motor faults (simulated plant). | Python, PuLP, FastAPI, React |
-| [**Gold Price Predictor**](https://github.com/lucifer-135/Algo-Trading-Gold-Price-Predictor) | Asks whether ML can trade gold profitably. Walk-forward tested over 18 years. The edge disappears after trading costs, and the app shows why. | Python, Scikit-Learn, Streamlit |
+| [**Link Necromancer**](https://github.com/lucifer-135/link-necromancer)<br />[Live demo](https://link-necromancer-iota.vercel.app) | Finds links in docs that died or now point to someone else's site. CLI, GitHub Action, web app and MCP server. | TypeScript, Next.js, GitHub Actions |
+| [**Freshness Guard**](https://github.com/lucifer-135/freshness-guard)<br />[Video](https://youtu.be/KPoPrzxohDk) | A plugin for the Bifrost LLM gateway that catches outdated facts in model answers and checks them against live sources. | Go, Tavily, Docker |
+| [**UrjaNetra**](https://github.com/lucifer-135/urjanetra)<br />[Live demo](https://urjanetra.onrender.com/) | An energy co-pilot for small factories. Schedules furnaces into cheaper tariff hours and flags waste and motor faults (simulated plant). | Python, PuLP, FastAPI, React |
+| [**Gold Price Predictor**](https://github.com/lucifer-135/Algo-Trading-Gold-Price-Predictor)<br />[Live demo](https://algo-trading-gold-price-predictor.streamlit.app/) | Asks whether ML can trade gold profitably. Walk-forward tested over 18 years. The edge disappears after trading costs, and the app shows why. | Python, Scikit-Learn, Streamlit |
 
 ### 🛠️ Tech I use
 
@@ -58,7 +57,6 @@ I'm a second-year Mathematics and Computing student at IIT (ISM) Dhanbad. Most o
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/stats.svg" alt="GitHub stats" />
   <img height="165" src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/top-langs.svg" alt="Top languages" />
 </p>
 
@@ -70,7 +68,7 @@ I'm a second-year Mathematics and Computing student at IIT (ISM) Dhanbad. Most o
   <img src="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/activity-graph.svg" alt="Contribution graph" />
 </p>
 
-<!-- Snake and stats cards: generated daily by .github/workflows/snake.yml -->
+<!-- Snake and activity cards: generated daily by .github/workflows/snake.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifer-135/lucifer-135/output/github-snake-dark.svg" />
